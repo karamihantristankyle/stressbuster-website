@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StressBuster - Find Your Inner Peace</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        :root {
+            --soft-blue: #e0f2fe;
+            --deep-teal: #0f766e;
+            --sage: #f0fdf4;
+            --lavender: #f5f3ff;
+        }
+        body {
+            font-family: 'Quicksand', sans-serif;
+            scroll-behavior: smooth;
+            background: linear-gradient(135deg, var(--soft-blue) 0%, var(--sage) 100%);
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at center, rgba(255,255,255,0.8) 0%, rgba(224, 242, 254, 0.5) 100%);
+        }
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        .blob {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(147, 197, 253, 0.3) 0%, rgba(167, 243, 208, 0.2) 100%);
+            filter: blur(80px);
+            z-index: -1;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="text-slate-800 overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 glass">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-lucide="wind" class="text-teal-600 w-8 h-8"></i>
+                <span class="text-2xl font-bold text-teal-800">StressBuster</span>
+            </div>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#features" class="hover:text-teal-600 transition">Features</a>
+                <a href="#experience" class="hover:text-teal-600 transition">Experience</a>
+                <a href="#download" class="bg-teal-600 text-white px-6 py-2 rounded-full hover:bg-teal-700 transition shadow-lg">Download</a>
+            </div>
+            <button id="menu-btn" class="md:hidden text-teal-800 focus:outline-none">
+                <i data-lucide="menu" id="menu-icon"></i>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-md absolute top-full left-0 w-full shadow-xl border-t border-slate-100 p-6 flex flex-col space-y-4">
+            <a href="#features" class="text-lg font-medium hover:text-teal-600 py-2">Features</a>
+            <a href="#experience" class="text-lg font-medium hover:text-teal-600 py-2">Experience</a>
+            <a href="#download" class="bg-teal-600 text-white text-center px-6 py-3 rounded-xl hover:bg-teal-700 transition">Download Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <div class="blob top-[-10%] left-[-10%]"></div>
+        <div class="blob bottom-[-10%] right-[-10%]"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right" data-aos-duration="1000">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight text-slate-900 mb-6">
+                    Breathe. Relax. <br> <span class="text-teal-600">Play.</span>
+                </h1>
+                <p class="text-xl text-slate-600 mb-8 max-w-lg">
+                    Escape the chaos of daily life. StressBuster is a sensory experience designed to melt away your anxiety through soothing gameplay and ethereal soundscapes.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#download" class="flex items-center space-x-2 bg-teal-600 text-white px-8 py-4 rounded-2xl hover:bg-teal-700 transition transform hover:scale-105 shadow-xl">
+                        <i data-lucide="download" class="w-5 h-5"></i>
+                        <span class="font-semibold text-lg">Get Started</span>
+                    </a>
+                    <a href="#experience" class="flex items-center space-x-2 glass px-8 py-4 rounded-2xl hover:bg-white transition transform hover:scale-105">
+                        <i data-lucide="play-circle" class="w-5 h-5 text-teal-600"></i>
+                        <span class="font-semibold text-lg">Watch Demo</span>
+                    </a>
+                </div>
+            </div>
+            <div class="relative" data-aos="zoom-in" data-aos-duration="1200">
+                <div class="floating relative z-10">
+                    <img src="assets/websitelogin.PNG" alt="StressBuster App Login" class="rounded-[2.5rem] shadow-2xl border-8 border-white max-w-[300px] mx-auto md:ml-auto">
+                </div>
+                <!-- Decorative elements -->
+                <div class="absolute -top-10 -right-10 w-32 h-32 bg-blue-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse"></div>
+                <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-teal-200 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse delay-700"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 bg-white/40">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">Why StressBuster?</h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">Discover a new way to unwind with features designed by wellness experts and game designers.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="glass p-8 rounded-3xl transition-all duration-300 hover:shadow-2xl hover:-translate-y-3 hover:bg-white/90 cursor-pointer group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-teal-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                        <i data-lucide="waves" class="text-teal-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 group-hover:text-teal-700 transition-colors">ASMR Soundscapes</h3>
+                    <p class="text-slate-600">Immerse yourself in high-fidelity nature sounds and calming white noise tailored for relaxation.</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="glass p-8 rounded-3xl transition-all duration-300 hover:shadow-2xl hover:-translate-y-3 hover:bg-white/90 cursor-pointer group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-blue-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-3">
+                        <i data-lucide="sparkles" class="text-blue-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 group-hover:text-blue-700 transition-colors">Tactile Gameplay</h3>
+                    <p class="text-slate-600">Satisfying physics-based puzzles that provide instant stress relief through gentle interaction.</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="glass p-8 rounded-3xl transition-all duration-300 hover:shadow-2xl hover:-translate-y-3 hover:bg-white/90 cursor-pointer group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-purple-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-3">
+                        <i data-lucide="moon" class="text-purple-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 group-hover:text-purple-700 transition-colors">Sleep Mode</h3>
+                    <p class="text-slate-600">A dedicated mode with dimming visuals and sleep-inducing rhythms to help you drift off.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="order-2 md:order-1" data-aos="fade-right">
+                    <div class="relative">
+                        <img src="assets/feature-gradient.png" alt="Aesthetic Experience" class="rounded-[3rem] shadow-2xl transition-transform duration-500 hover:scale-105">
+                        <!-- Overlay text if needed -->
+                    </div>
+                </div>
+                <div class="order-1 md:order-2" data-aos="fade-left">
+                    <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6">Experience Pure Serenity</h2>
+                    <p class="text-xl text-slate-600 mb-8">
+                        Our unique aesthetic combines vibrant gradients with minimalist design to create an environment where your mind can finally rest.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center space-x-3 text-slate-700">
+                            <i data-lucide="check-circle-2" class="text-teal-600 w-6 h-6"></i>
+                            <span class="text-lg">Dynamic adaptive backgrounds</span>
+                        </li>
+                        <li class="flex items-center space-x-3 text-slate-700">
+                            <i data-lucide="check-circle-2" class="text-teal-600 w-6 h-6"></i>
+                            <span class="text-lg">Stress-reducing color palettes</span>
+                        </li>
+                        <li class="flex items-center space-x-3 text-slate-700">
+                            <i data-lucide="check-circle-2" class="text-teal-600 w-6 h-6"></i>
+                            <span class="text-lg">Fluid interface transitions</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="py-24">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="glass p-12 rounded-[3rem] shadow-2xl relative overflow-hidden" data-aos="zoom-out">
+                <div class="relative z-10">
+                    <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6">Take Peace With You</h2>
+                    <p class="text-xl text-slate-600 mb-10">Available on all your favorite devices. Download now and start your journey to tranquility.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                        <!-- App Store -->
+                        <a href="#" class="flex items-center justify-center space-x-3 bg-black text-white p-4 rounded-2xl hover:opacity-80 transition transform hover:-translate-y-1">
+                            <i data-lucide="apple" class="w-8 h-8"></i>
+                            <div class="text-left">
+                                <p class="text-xs">Download on the</p>
+                                <p class="text-lg font-bold leading-tight">App Store</p>
+                            </div>
+                        </a>
+                        
+                        <!-- Google Play -->
+                        <a href="#" class="flex items-center justify-center space-x-3 bg-slate-800 text-white p-4 rounded-2xl hover:opacity-80 transition transform hover:-translate-y-1">
+                            <i data-lucide="play" class="w-8 h-8 text-green-400"></i>
+                            <div class="text-left">
+                                <p class="text-xs">Get it on</p>
+                                <p class="text-lg font-bold leading-tight">Google Play</p>
+                            </div>
+                        </a>
+                        
+                        <!-- APK Download -->
+                        <a href="#" class="flex items-center justify-center space-x-3 bg-teal-600 text-white p-4 rounded-2xl hover:bg-teal-700 transition transform hover:-translate-y-1">
+                            <i data-lucide="box" class="w-8 h-8"></i>
+                            <div class="text-left">
+                                <p class="text-xs">Direct Download</p>
+                                <p class="text-lg font-bold leading-tight">APK File</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Background Decoration -->
+                <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-teal-100 rounded-full filter blur-3xl opacity-50"></div>
+                <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-64 h-64 bg-blue-100 rounded-full filter blur-3xl opacity-50"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center space-x-2 mb-6 md:mb-0">
+                <i data-lucide="wind" class="text-teal-600 w-6 h-6"></i>
+                <span class="text-xl font-bold text-teal-800">StressBuster</span>
+            </div>
+            <div class="flex space-x-8 text-slate-500 mb-6 md:mb-0">
+                <a href="#" class="hover:text-teal-600">Privacy Policy</a>
+                <a href="#" class="hover:text-teal-600">Terms of Service</a>
+                <a href="#" class="hover:text-teal-600">Contact Us</a>
+            </div>
+            <div class="flex space-x-4">
+                <a href="#" class="w-10 h-10 glass rounded-full flex items-center justify-center text-slate-600 hover:text-teal-600 transition">
+                    <i data-lucide="twitter" class="w-5 h-5"></i>
+                </a>
+                <a href="#" class="w-10 h-10 glass rounded-full flex items-center justify-center text-slate-600 hover:text-teal-600 transition">
+                    <i data-lucide="instagram" class="w-5 h-5"></i>
+                </a>
+                <a href="#" class="w-10 h-10 glass rounded-full flex items-center justify-center text-slate-600 hover:text-teal-600 transition">
+                    <i data-lucide="facebook" class="w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+        <div class="text-center mt-8 text-slate-400 text-sm">
+            &copy; 2026 StressBuster Studio. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button id="scroll-top" class="fixed bottom-8 right-8 bg-teal-600 text-white p-4 rounded-full shadow-2xl opacity-0 transition-opacity duration-300 hover:bg-teal-700 focus:outline-none z-50">
+        <i data-lucide="arrow-up" class="w-6 h-6"></i>
+    </button>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        // Initialize AOS
+        AOS.init({
+            once: true,
+            mirror: false,
+            duration: 800,
+            easing: 'ease-out-cubic'
+        });
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const isHidden = mobileMenu.classList.contains('hidden');
+            menuIcon.setAttribute('data-lucide', isHidden ? 'menu' : 'x');
+            lucide.createIcons();
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.setAttribute('data-lucide', 'menu');
+                lucide.createIcons();
+            });
+        });
+
+        // Smooth navbar background and scroll-to-top visibility
+        const scrollTopBtn = document.getElementById('scroll-top');
+        
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+                nav.style.background = 'rgba(255, 255, 255, 0.9)';
+                scrollTopBtn.classList.remove('opacity-0');
+            } else {
+                nav.classList.remove('shadow-md');
+                nav.style.background = 'rgba(255, 255, 255, 0.7)';
+                scrollTopBtn.classList.add('opacity-0');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
